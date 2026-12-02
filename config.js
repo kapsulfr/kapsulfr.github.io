@@ -5,5 +5,7 @@ window.KAPSUL_SUPABASE = {
   /* adresses e-mail qui peuvent voir le tableau de bord (#admin) */
   admins: ["achatlothaire@gmail.com"],
   /* adresse de contact affichée sur le site (laisser vide = pas d'adresse) */
-  contact: ""
+  contact: "frkapsul@gmail.com",
+  /* ID client Google (Google Cloud → Clients → Kapsul site) */
+  googleClientId: ""
 };

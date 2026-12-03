@@ -1,0 +1,18 @@
+# Kapsul : garde le projet Supabase actif (appel léger tous les 2 jours)
+name: Garder Supabase actif
+on:
+  schedule:
+    - cron: "23 7 */2 * *"
+  workflow_dispatch:
+permissions: {}
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Appel de la base
+        run: |
+          curl -fsS -X POST "https://duyyckgclzytjwhixelw.supabase.co/rest/v1/rpc/kapsul_ping" \
+            -H "apikey: sb_publishable_LMLZ7nQBlX4ctFoiqwAdXw_Qpmwm90G" \
+            -H "Content-Type: application/json" \
+            -d '{}'

@@ -11,7 +11,7 @@
 <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" href="favicon.ico?v=2" sizes="48x48"><link rel="icon" type="image/svg+xml" href="favicon.svg?v=2"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=2"><link rel="mask-icon" href="favicon.svg" color="#1a1613"><meta name="theme-color" content="#1a1613"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Kapsul">
 <meta name="description" content="Kapsul : réviser le brevet 2027 avec des fiches, des quiz, des contrôles tests, des brevets blancs et le programme de 3e.">
 <link rel="preload" href="manrope-500.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="manrope-800.woff2" as="font" type="font/woff2" crossorigin>
-<style>@font-face{font-family:Manrope;font-style:normal;font-weight:400;font-display:swap;src:url(manrope-400.woff2)format("woff2")}@font-face{font-family:Manrope;font-style:normal;font-weight:500;font-display:swap;src:url(manrope-500.woff2)format("woff2")}@font-face{font-family:Manrope;font-style:normal;font-weight:600;font-display:swap;src:url(manrope-600.woff2)format("woff2")}@font-face{font-family:Manrope;font-style:normal;font-weight:700;font-display:swap;src:url(manrope-700.woff2)format("woff2")}@font-face{font-family:Manrope;font-style:normal;font-weight:800;font-display:swap;src:url(manrope-800.woff2)format("woff2")}@font-face{font-family:Unbounded;font-style:normal;font-weight:800;font-display:swap;src:url(unbounded-800.woff2)format("woff2")}</style>
+<style>@font-face{font-family:Manrope;font-style:normal;font-weight:400;font-display:swap;src:url(manrope-400.woff2) format("woff2")}@font-face{font-family:Manrope;font-style:normal;font-weight:500;font-display:swap;src:url(manrope-500.woff2) format("woff2")}@font-face{font-family:Manrope;font-style:normal;font-weight:600;font-display:swap;src:url(manrope-600.woff2) format("woff2")}@font-face{font-family:Manrope;font-style:normal;font-weight:700;font-display:swap;src:url(manrope-700.woff2) format("woff2")}@font-face{font-family:Manrope;font-style:normal;font-weight:800;font-display:swap;src:url(manrope-800.woff2) format("woff2")}@font-face{font-family:Unbounded;font-style:normal;font-weight:800;font-display:swap;src:url(unbounded-800.woff2) format("woff2")}</style>
 <style>
 /* VOICE: calme, net, sérieux mais chaleureux ; une appli d'élève bien rangée
    IDEA: un carnet de révision moderne : une carte noire pour le compte à rebours, des cartes blanches arrondies pour le reste
@@ -1599,6 +1599,51 @@ body.adfopen{overflow:hidden}
 .mshort .mscl,.mshort .msr{display:grid;grid-template-columns:1fr 1fr;gap:2px;margin-top:10px;padding-top:10px;border-top:1px solid var(--line)}.mshort .msr{border-top:0;margin-top:8px;padding-top:0}.mshort .mscl[hidden],.mshort .msr[hidden],.mshort .msm[hidden]{display:none}.mshort a.msli{display:flex;align-items:center;gap:10px;padding:7px 8px;border-radius:11px;font-size:14px;font-weight:700;color:var(--ink);text-decoration:none}.mshort a.msli .msic{width:32px;height:32px;border-radius:10px}.mshort a.msli .msic svg{width:17px;height:17px}.mshort a.msli:hover,.mshort a.msli:focus-visible{background:var(--soft)}
 #sh-l.mshort{display:block;padding:4px 2px 8px}#sh-l.mshort .mst{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}#sh-l.mshort .mscl,#sh-l.mshort .msr{grid-template-columns:1fr}@media(max-width:420px){.mshort .mst{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .myclsl{list-style:none;padding:0;margin:4px 0 0}.myclsl li{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid var(--line)}.myclsl li:first-child{border-top:0}
+
+/* v20 refonte élève */
+.hcd{display:inline-flex;align-items:baseline;gap:6px;font-size:13px;color:#ecdccd;margin-bottom:6px}.hcd b{font-family:Unbounded,sans-serif;font-size:15px;color:#fff;letter-spacing:-.01em}
+.hnk{display:block;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--brown)}
+.hnext .hnk{color:#e9c9a8}
+.d10{margin-bottom:16px}
+.d10h{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:10px}.d10h h2{font-size:clamp(19px,3vw,24px);margin:4px 0 0;letter-spacing:-.02em}
+.d10 .meter{margin-bottom:12px}
+.d10l{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.d10l button{width:100%;display:flex;align-items:center;gap:12px;text-align:left;border:1px solid var(--line);background:var(--card);border-radius:14px;padding:11px 14px;color:var(--ink);font:inherit;cursor:pointer}
+.d10l button:hover{border-color:var(--brown)}
+.d10l b{display:block}.d10l em{display:block;font-style:normal;font-size:13px;color:var(--mute);margin-top:2px}
+.d10l i{margin-left:auto;font-style:normal;color:var(--brown);font-weight:800}
+.d10n{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--soft);font-weight:800;font-size:14px}
+.d10l li.ok button{background:var(--soft);border-color:transparent}.d10l li.ok .d10n{background:var(--ok);color:#fff}.d10l li.ok b{text-decoration:line-through;text-decoration-color:var(--mute)}
+.hsub .title{margin-top:8px!important}
+@media(max-width:700px){.hsub .g4:has(>.subj){grid-auto-flow:row;grid-template-columns:1fr 1fr;grid-auto-columns:auto;overflow:visible;margin:0;padding:0;gap:10px}
+ .hsub .subj{padding:14px;gap:8px}.hsub .subj .top{gap:8px}.hsub .subj h3{font-size:15px}.hsub .subj p{font-size:12px;line-height:1.35}.hsub .subj .acts{display:none}.hsub .subj svg{width:34px;height:34px}}
+.hmore{margin-top:18px;padding:0!important;overflow:hidden}
+.hmore>summary{list-style:none;cursor:pointer;padding:16px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.hmore>summary::-webkit-details-marker{display:none}
+.hmore>summary span{display:grid}.hmore>summary em{font-style:normal;font-size:13px;color:var(--mute)}
+.hmore>summary::after{content:"▾";color:var(--brown);font-weight:800}.hmore[open]>summary::after{content:"▴"}
+.hmore>.hero{padding:0 12px 12px;margin:0}
+.chplan{list-style:none;margin:0 0 12px;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;counter-reset:none}
+.chplan button{width:100%;height:100%;display:flex;gap:10px;align-items:center;text-align:left;border:1px solid var(--line);background:var(--card);border-radius:14px;padding:10px 12px;color:var(--ink);font:inherit;cursor:pointer}
+.chplan button:hover{border-color:var(--brown)}
+.chplan b{display:block;font-size:14px}.chplan em{display:block;font-style:normal;font-size:12px;color:var(--mute);line-height:1.3}
+.cpn{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--soft);font-weight:800;font-size:13px}
+.chplan li.ok .cpn{background:var(--ok);color:#fff}
+@media(max-width:700px){.chplan{grid-template-columns:repeat(4,1fr);gap:6px}.chplan button{flex-direction:column;gap:4px;padding:8px 4px;text-align:center;justify-content:flex-start}.chplan b{font-size:12px}.chplan em{display:none}}
+.chstw{position:relative;margin-bottom:12px}
+.chst{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:7px 14px;font:inherit;font-size:13.5px;cursor:pointer}
+.chst i{width:10px;height:10px;border-radius:50%;background:var(--sc);outline:1px solid var(--line)}
+.chstm{margin:8px 0 0}
+.chtabs{-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent)}
+.chtabs.end{-webkit-mask-image:none;mask-image:none}
+.bex details.hl>summary{outline:2px solid var(--brown);border-radius:10px}
+.cempty{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}.cempty p{margin:0;max-width:52ch}
+.bdmore{margin-top:12px}.bdmore>summary{cursor:pointer;font-weight:700;color:var(--brown);padding:6px 0}
+body.easy main{line-height:1.7;letter-spacing:.04em;word-spacing:.16em}
+body.easy main p,body.easy main li{max-width:68ch}
+body.easy main em,body.easy main i,body.easy main cite{font-style:normal}
+body.tsz1{zoom:1.1}body.tsz2{zoom:1.22}
+.wrbox{display:grid;gap:6px;margin:0 0 10px}.wra{width:100%;min-height:96px;resize:vertical;font:inherit;line-height:1.5}.wrg{margin-top:12px;padding:12px;border-radius:12px;background:var(--soft);display:grid;gap:6px}
 </style>
 </head>
 <body>

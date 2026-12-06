@@ -650,7 +650,7 @@ body.cting{user-select:none}body.cting textarea,body.cting input{user-select:tex
 .chist{display:grid;gap:10px;margin-top:12px}.chist>div{display:grid;grid-template-columns:200px 1fr auto;gap:10px;align-items:center;font-size:14px}
 .lbl .lnk{margin-left:6px}.lbl>div{grid-template-columns:36px 1fr auto auto}
 .enc{display:flex;gap:16px;align-items:center;min-height:0}
-.tour{position:fixed;inset:0;z-index:70}.thole{position:fixed;border-radius:16px;box-shadow:0 0 0 9999px rgba(10,8,6,.62);transition:all .25s;pointer-events:none}
+.tour{position:fixed;inset:0;z-index:1000}.thole{position:fixed;border-radius:16px;box-shadow:0 0 0 9999px rgba(10,8,6,.5);transition:all .25s;pointer-events:none}.tbg{position:fixed;inset:0;background:rgba(10,8,6,.5)}
 .ttip{position:fixed;left:50%;transform:translateX(-50%);width:min(420px,calc(100vw - 24px));background:var(--card);color:var(--ink);border-radius:20px;padding:18px;box-shadow:0 12px 40px rgba(0,0,0,.3);font:16px/1.5 Manrope,sans-serif}.ttip h3{margin:4px 0}
 @media(max-width:640px){.chist>div{grid-template-columns:1fr auto}.chist>div .tsbar{grid-column:1/-1;grid-row:2}}
 
@@ -1664,6 +1664,8 @@ body.tsz1{zoom:1.1}body.tsz2{zoom:1.22}
 @media (max-width:700px){.bvcd{width:auto;height:auto}.bvcd b{font-size:28px}}
 .ctltop .card{padding:12px 16px;min-height:0}.ctlnx b{font-size:16px}.ctlrv{grid-auto-flow:column;justify-content:space-between;align-items:center}.ctlrv b{font-size:15px}
 .qhbox ol{margin:10px 0 0 18px;display:grid;gap:6px}.qhbox .ctlhelp{border:0;padding:0;background:none;box-shadow:none}
+.sin{margin:10px 12px;border:1.5px solid var(--line);border-radius:999px;padding:4px 6px 4px 16px;border-bottom:1.5px solid var(--line)}.sin:focus-within{border-color:var(--brown)}.sin input,.sin input:focus,.sin input:focus-visible{outline:none!important;box-shadow:none!important;border-radius:999px}.sin .btn{border-radius:999px}
+@media screen{.poster2{aspect-ratio:auto!important;overflow:visible}}
 </style>
 </head>
 <body>
